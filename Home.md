@@ -35,4 +35,5 @@ scala は val と var で immutable/mutable を使い分ける。Rust はデフ�
 以下のものは、教科書を読んでもそもそもどんなものかがよくわからない。当然何がうれしいのか、どんな時に使うのか、具体的なイメージがわかない。
  * functor
  * applicative functor
+ * monoid
  * monad
