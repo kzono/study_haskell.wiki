@@ -18,7 +18,7 @@
 * [箱で考えるFunctor、ApplicativeそしてMonad](https://qiita.com/suin/items/0255f0637921dcdfe83b)
 
 ### 表記法
-圏論で使われる図は　　　というらしい。
+圏論で使われる図は　可換図式　　というらしい。
 
 
 # functor(関手)
