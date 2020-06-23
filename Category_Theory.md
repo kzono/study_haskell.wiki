@@ -6,5 +6,5 @@
 1. monoid 
 1. monad
 
-圏論の参考書として[圏論の道案内]()
+圏論の参考書として[圏論の道案内](https://www.amazon.co.jp/dp/4297107236/ref=cm_sw_em_r_mt_dp_U_XKG8EbFRTK199)を採用する。
 # functor
