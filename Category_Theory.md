@@ -21,7 +21,7 @@
 圏論で使われる図は　可換図式　　というらしい。
 * [圏論の可換図式をLaTeXで描く方法](https://haskell.hatenablog.com/entry/How-to-draw-a-category-theory-commutative-diagram-in-LaTeX)
 * [MathJaxで可換図](http://www.techistory.net/math.php?page=280)
-* []()
+* [MathJaxで可換図式](https://m-hiyama.hatenablog.com/entry/2019/10/16/143803)
 * [圏論と群論](https://advent.naughie.net/2018/math.html)
 
 
