@@ -8,6 +8,7 @@
 
 圏論の参考書として[圏論の道案内](https://www.amazon.co.jp/dp/4297107236/ref=cm_sw_em_r_mt_dp_U_XKG8EbFRTK199)を採用する。
 ## 参考URL
+* [圏論入門前の準備運動―集合と写像―](https://qiita.com/norkron/items/237735106ee6e5333678)
 * [もう諦めない圏論基礎―モノイドからモナドへ―](https://qiita.com/norkron/items/aff3ce925edc6be74923#%E7%9B%AE%E6%AC%A1)
 * [30分でわかるJavaScriptプログラマのためのモナド入門](https://kentutorialbook.github.io/30minLearningJavaScriptMonad/)
 * [もう諦めない圏論入門―対象と射―](https://qiita.com/norkron/items/f90d851daf05a2efa567)
