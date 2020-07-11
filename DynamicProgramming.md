@@ -41,6 +41,7 @@ python にはこの問題専用のライブラリがあるらしい。(from orto
 - [Google Optimization Toolsで組み合わせ最適化](http://chachay.hatenablog.com/entry/2017/08/05/170756)
 - [PuLP による数理最適化超入門](http://www.nct9.ne.jp/m_hiroi/light/pulp07.html)
 - []()
+- [2.2 組み立てスケジューリング](http://www.cs.gunma-u.ac.jp/~nakano/Al/note2.html)
 - []()
 
 # 経路問題
@@ -57,7 +58,7 @@ python にはこの問題専用のライブラリがあるらしい。(from orto
 - [運搬経路問題(VRP)を解く　混合整数計画編](https://qiita.com/shinji071/items/2f593d2610cdaf2ca5e6)
 - [組合せ最適化 - 典型問題 - 運搬経路(配送最適化)問題](https://qiita.com/SaitoTsutomu/items/1126e1493ff601a858c9)
 
-- [2.2 組み立てスケジューリング](http://www.cs.gunma-u.ac.jp/~nakano/Al/note2.html)
+
 # グラフ・ネットワーク問題
 ## 最短経路問題
 - [最短経路問題 Wikipedia](https://ja.wikipedia.org/wiki/%E6%9C%80%E7%9F%AD%E7%B5%8C%E8%B7%AF%E5%95%8F%E9%A1%8C)
