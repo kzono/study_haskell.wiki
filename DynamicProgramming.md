@@ -36,6 +36,13 @@ python にはこの問題専用のライブラリがあるらしい。(from orto
 - [Google OR-Tools](https://developers.google.com/optimization)
 
 ## ジョブショップ問題
+- [組合せ最適化 - 典型問題 - ジョブショップ問題](https://qiita.com/SaitoTsutomu/items/d088959bf884d40b2053)
+- [スケジューリング問題](http://autonomous.jp/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C/)
+- [Google Optimization Toolsで組み合わせ最適化](http://chachay.hatenablog.com/entry/2017/08/05/170756)
+- [PuLP による数理最適化超入門](http://www.nct9.ne.jp/m_hiroi/light/pulp07.html)
+- []()
+- []()
+
 # 経路問題
 ## 巡回セールスマン問題
 - [巡回セールスマン問題 Wikipedia](https://ja.wikipedia.org/wiki/%E5%B7%A1%E5%9B%9E%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9%E3%83%9E%E3%83%B3%E5%95%8F%E9%A1%8C)
