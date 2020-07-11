@@ -46,6 +46,9 @@ python にはこの問題専用のライブラリがあるらしい。(from orto
 -[]()
 
 ## 運搬経路問題
+- [運搬経路問題（配送最適化問題，Vehicle Routing Problem) をPuLPで解く](https://qiita.com/r_nsd/items/19dcb30f5478384f90d3)
+- [運搬経路問題(VRP)を解く　混合整数計画編](https://qiita.com/shinji071/items/2f593d2610cdaf2ca5e6)
+- [組合せ最適化 - 典型問題 - 運搬経路(配送最適化)問題](https://qiita.com/SaitoTsutomu/items/1126e1493ff601a858c9)
 
 - [2.2 組み立てスケジューリング](http://www.cs.gunma-u.ac.jp/~nakano/Al/note2.html)
 # グラフ・ネットワーク問題
