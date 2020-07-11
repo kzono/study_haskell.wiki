@@ -25,6 +25,15 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 ## ピンパッキング問題
 # スケジューリング問題
 ## 勤務スケジューリング問題
+実用性・必要性が高いがゆえに、ライブラリや専用ソフトウェア（solver)が存在する。製品もあるらしい。
+
+python にはこの問題専用のライブラリがあるらしい。(from ortoolpy import shift_scheduling)- [組合せ最適化を使おう](https://qiita.com/SaitoTsutomu/items/e79ad9ca61a82d5482fa)
+- [組合せ最適化 - 典型問題 - 勤務スケジューリング問題](https://qiita.com/SaitoTsutomu/items/e79ad9ca61a82d5482fa)
+- [スケジューリング問題](http://research.nii.ac.jp/~uno/schedule.htm)
+- [シフトスケジューリング問題 (入門)](https://tech.unifa-e.com/entry/2019/06/21/064243)
+- [勤務表を解くアルゴリズム](https://www.nurse-scheduling-software.com/tutorial/newpage4.htm)
+- [Google OR-Tools](https://developers.google.com/optimization)
+
 ## ジョブショップ問題
 # 経路問題
 ## 巡回セールスマン問題
