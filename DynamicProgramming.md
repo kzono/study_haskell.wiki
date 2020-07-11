@@ -27,7 +27,8 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 ## 勤務スケジューリング問題
 実用性・必要性が高いがゆえに、ライブラリや専用ソフトウェア（solver)が存在する。製品もあるらしい。
 
-python にはこの問題専用のライブラリがあるらしい。(from ortoolpy import shift_scheduling)- [組合せ最適化を使おう](https://qiita.com/SaitoTsutomu/items/e79ad9ca61a82d5482fa)
+python にはこの問題専用のライブラリがあるらしい。(from ortoolpy import shift_scheduling)
+- [組合せ最適化を使おう](https://qiita.com/SaitoTsutomu/items/e79ad9ca61a82d5482fa)
 - [組合せ最適化 - 典型問題 - 勤務スケジューリング問題](https://qiita.com/SaitoTsutomu/items/e79ad9ca61a82d5482fa)
 - [スケジューリング問題](http://research.nii.ac.jp/~uno/schedule.htm)
 - [シフトスケジューリング問題 (入門)](https://tech.unifa-e.com/entry/2019/06/21/064243)
@@ -49,4 +50,11 @@ python にはこの問題専用のライブラリがあるらしい。(from orto
 - [2.2 組み立てスケジューリング](http://www.cs.gunma-u.ac.jp/~nakano/Al/note2.html)
 # グラフ・ネットワーク問題
 ## 最短経路問題
+- [最短経路問題 Wikipedia](https://ja.wikipedia.org/wiki/%E6%9C%80%E7%9F%AD%E7%B5%8C%E8%B7%AF%E5%95%8F%E9%A1%8C)
+- [最短経路問題の解法まとめ](https://qiita.com/ta-ka/items/a023a11efe17ab097433)
+- [ダイクストラ法（最短経路問題）](http://www.deqnotes.net/acmicpc/dijkstra/)
+- [グラフを扱おう：最短路問題(slideshare)](https://www.slideshare.net/hcpc_hokudai/shortest-path-50585527)
+- [Haskellで最短経路問題](https://gist.github.com/lvs7k/f12843f3b129dacb4ce0e6544420f185)
+- [Haskellでダイクストラ法](https://tyfkda.github.io/blog/2013/02/22/dijkstra-haskell.html)
+- [探索問題を Haskell で解く](https://qiita.com/ryohji/items/d8bdba1648978c308cdd)
 
