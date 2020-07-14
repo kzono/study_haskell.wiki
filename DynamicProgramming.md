@@ -21,7 +21,7 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 ## ナップサック問題
 - [典型的な DP (動的計画法) のパターンを整理 Part 1 ～ ナップサック DP 編 ～](https://qiita.com/drken/items/a5e6fe22863b7992efdb)
 - [ナップサック問題をHaskellで解く](https://tyfkda.github.io/blog/2016/07/15/knapsack.html)
-- [ナップザック問題をHaskellで解いてみる](http://yukoba.hatenablog.jp/entry/20080202/p1)
+- [ナップザック問題をHaskellで解いてみる](https://qiita.com/ttatsf/items/40da0ca54f257926e733)
 - [ナップサック問題をHaskellとScalaで](http://yukoba.hatenablog.jp/entry/20080202/p1)
 ## ビンパッキング問題
 - [ビンパッキング問題 Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C#:~:text=%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C%EF%BC%88%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0,%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82)
