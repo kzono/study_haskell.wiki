@@ -35,6 +35,11 @@ array (1,5) [(1,1),(2,4),(3,9),(4,16),(5,25)]
 Prelude Data.Array> print $ a ! 3
 9
 ```
+STUArray
+- [【Haskell】様々な配列その2（MArray編）](https://qiita.com/penguinshunya/items/70953f23a7917f4ca74e)
+- [【Haskell】様々な配列その2（MArray編）(github)](https://gist.github.com/penguinshunya/7759da237ec0c64516355c79566c50d5)
+- [Haskellでエラトステネスの篩(STUArray)](https://g940425.hatenadiary.org/entry/20110827/1314442246)
+- [第20回　更新を高速化するためのSTモナド](https://xtech.nikkei.com/it/article/COLUMN/20080603/305833/)
 
 ## ビンパッキング問題
 - [ビンパッキング問題 Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C#:~:text=%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C%EF%BC%88%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0,%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82)
