@@ -41,7 +41,7 @@ STUArray
 - [Haskellでエラトステネスの篩(STUArray)](https://g940425.hatenadiary.org/entry/20110827/1314442246)
 - [第20回　更新を高速化するためのSTモナド](https://xtech.nikkei.com/it/article/COLUMN/20080603/305833/)
 - [wiki.haskell.org Arrays](https://wiki.haskell.org/Arrays)
-- [STUArray のサンプルコード](https://wandbox.org/permlink/NAYvgNZ2GY2NjuhU)
+- [STUArray のサンプルコード](https://wandbox.org/permlink/LD7DLKn17bAKqH0x)
 ## ビンパッキング問題
 - [ビンパッキング問題 Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C#:~:text=%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C%EF%BC%88%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0,%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82)
 - [ビンパッキング問題の解き方](https://qiita.com/SaitoTsutomu/items/3a970e071768bbe96005)
