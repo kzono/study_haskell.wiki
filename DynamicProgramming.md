@@ -25,6 +25,8 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 - [ナップサック問題をHaskellとScalaで](http://yukoba.hatenablog.jp/entry/20080202/p1)
 - [プログラミングコンテストでの動的計画法(SlideShare)](https://www.slideshare.net/iwiwi/ss-3578511)
 - [ナップサック問題を動的計画法(DP)で解く～最適解も導く～](https://qiita.com/hxbdy625/items/a6f9363d9e19d360827e)
+- [【C#】ナップサック問題の最適値を満たす商品の番号を求める（動的計画法）](https://kanchi0914.hatenablog.com/entry/2019/10/21/185243)
+
 ### Haskell の文法
 Haskell で配列を扱う
  - [Haskell における配列の使い方](http://wwwa.pikara.ne.jp/okojisan/haskell-sort/array.html)
