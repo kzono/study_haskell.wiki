@@ -44,7 +44,7 @@ STUArray
 - [STArray のサンプルコード](https://wandbox.org/permlink/LD7DLKn17bAKqH0x)
 - [STUArray のサンプルコード](https://wandbox.org/permlink/NeUId3R4C15iN9Kd)
 - [Haskellの多次元配列パッケージRepaを使ってみました（雑多なまとめ）](http://blog.livedoor.jp/rtabaladi_58/archives/65877827.html)
-
+- [Numeric Haskell: A Repa Tutorial](https://wiki.haskell.org/Numeric_Haskell:_A_Repa_Tutorial)
 ## ビンパッキング問題
 - [ビンパッキング問題 Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C#:~:text=%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E5%95%8F%E9%A1%8C%EF%BC%88%E3%83%93%E3%83%B3%E3%83%91%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0,%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E3%82%82%E3%81%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82)
 - [ビンパッキング問題の解き方](https://qiita.com/SaitoTsutomu/items/3a970e071768bbe96005)
