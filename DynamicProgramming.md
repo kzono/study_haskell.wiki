@@ -18,6 +18,9 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 - [Programmer Competency Matrix](https://sijinjoseph.com/programmer-competency-matrix/)
 - [Educational DP Contest / DP まとめコンテスト](https://atcoder.jp/contests/dp/) 26問！
 - [アルゴリズムイントロダクション15章 動的計画法(SlideShare)](https://www.slideshare.net/nitoyon/ss-1086077)
+- [長方形探索：　最大長方形の面積　Largest Rectangle](http://algorithms.blog55.fc2.com/blog-category-6.html)
+- [アルゴリズム（2020年度）](https://yatani.jp/teaching/doku.php?id=2020algorithms:start)
+
 
 # 切り出し・詰め込み問題
 ## ナップサック問題
@@ -29,6 +32,9 @@ Haskell にはリスト内包表記があり、離散的な多変数の組合せ
 - [ナップサック問題を動的計画法(DP)で解く～最適解も導く～](https://qiita.com/hxbdy625/items/a6f9363d9e19d360827e)
 - [【C#】ナップサック問題の最適値を満たす商品の番号を求める（動的計画法）](https://kanchi0914.hatenablog.com/entry/2019/10/21/185243)
 - [01ナップサック問題を動的計画法で解く場合の考え方](http://pieceofnostalgy.blogspot.com/2013/12/01.html)
+- [意外と解説がない！動的計画法で得た最適解を「復元」する一般的な方法](https://qiita.com/drken/items/0c7bab0384438f285f93)
+- [アルゴリズムc 第7回 動的計画法 ナップザック問題](http://nw.tsuda.ac.jp/class/algoC/c7.html)
+- [欲張り法 [2], 動的計画法](http://www.nct9.ne.jp/m_hiroi/light/pyalgo23.html)
 
 ### Haskell の文法
 Haskell で配列を扱う
