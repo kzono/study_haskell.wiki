@@ -16,7 +16,16 @@
 
 [Scala関数型デザイン＆プログラミング](https://book.impress.co.jp/books/1114101091)より
 
+失敗や例外を通常の値で表し、エラー処理とリカバリに共通するパターンを高階関数として抽出する。
+高階関数を使うことにより、「エラー処理のロジックを一本化」という例外の主な利点も維持できる。
 
-## 参考書
-- [JavaScript関数型プログラミング](https://book.impress.co.jp/books/1115101137)
-- [Scala関数型デザイン＆プログラミング](https://book.impress.co.jp/books/1114101091)
+ - 例外は参照透過性を失わせ、コンテキストへの依存をもたらすため、結果を予想することが難しくなる。例外はエラー処理にのみ使用すべきであり、制御フローには使用すべきではない。
+ - 例外は型安全ではない
+
+## 代数的データ型（Algebraic data type）
+戻り値として正常値または異常値を入れられる型として、代数的データ型を使う。
+- haskell : maybe, either
+- scala : Option, Either
+- C++ : [std::optional](https://cpprefjp.github.io/reference/optional/optional.html)
+- Java : [Optional](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Optional.html)
+- Rust : [Option](https://doc.rust-jp.rs/rust-by-example-ja/std/option.html), [Result](https://doc.rust-jp.rs/rust-by-example-ja/std/result.html)
