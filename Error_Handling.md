@@ -25,7 +25,7 @@
 ## 代数的データ型（Algebraic data type）
 戻り値として正常値または異常値を入れられる型として、代数的データ型を使う。
 - Haskell : maybe, either
-- scala : Option, Either
+- Scala : Option, Either
 - C++ : [std::optional](https://cpprefjp.github.io/reference/optional/optional.html)
 - Java : [Optional](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Optional.html)
 - Rust : [Option](https://doc.rust-jp.rs/rust-by-example-ja/std/option.html), [Result](https://doc.rust-jp.rs/rust-by-example-ja/std/result.html)
