@@ -29,6 +29,11 @@
 - C++ : [std::optional](https://cpprefjp.github.io/reference/optional/optional.html)
 - Java : [Optional](https://docs.oracle.com/javase/jp/8/docs/api/java/util/Optional.html)
 - Rust : [Option](https://doc.rust-jp.rs/rust-by-example-ja/std/option.html), [Result](https://doc.rust-jp.rs/rust-by-example-ja/std/result.html)
-
+ 
 C++, Java, Scala は例外を使うこともできるし、例外を使わないエラー処理を行うこともできる。
 一方、Haskell や Rust にはそもそも例外機構がないので例外を使うことができない。
+
+## 多値返し
+Go や Elixer は戻り値として（正常値, 成功 or 失敗)といった値のセットを返す。
+- [GolangのErrorについて分かったこと](https://trap.jp/post/1383/)
+- Elixer school [エラーハンドリング](https://elixirschool.com/ja/lessons/intermediate/error_handling)
